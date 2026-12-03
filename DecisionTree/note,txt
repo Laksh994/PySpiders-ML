@@ -1,0 +1,4 @@
+When to use decision tree ?
+-less samples
+-non linear data
+-mixed column types(numerical and categorical)
